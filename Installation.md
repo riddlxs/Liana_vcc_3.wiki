@@ -7,7 +7,7 @@ The following steps outline the process for installing the Cat Café Manager sys
 
 Download the project from GitHub using the following command:
 [
-git clone (https://github.com/username/cat-cafe-manager.git)
+git clone https://github.com/username/cat-cafe-manager.git
 
 ---
 
